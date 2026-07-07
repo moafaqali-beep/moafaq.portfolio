@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moafaq Ali — Art Director &amp; Senior Visual Designer</title>
+  <meta name="description" content="Moafaq Ali — Art Director & Senior Visual Designer. Selected works, branding and motion content." />
+  <meta name="author" content="Moafaq Ali" />
+  <meta name="theme-color" content="#0d0d0d" />
+
+  <!-- ════════════════ FAVICON ════════════════
+       ADD YOUR ICON HERE: drop your files in the site root (and /img) and
+       keep these paths, or change them to match your filenames.
+       Recommended files: favicon.ico (root), img/favicon-32.png,
+       img/favicon-180.png (for Apple devices). -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="img/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="img/favicon-180.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <script>
+  document.addEventListener('contextmenu', event => event.preventDefault());
+</script>
+
+  <!-- Progress bar -->
+  <div id="progress-bar"></div>
+
+  <!-- Navigation (fixed). Items are NON-clickable text (spans). -->
+  <nav>
+    <div class="nav-logo">Moafaq Ali</div>
+    <ul class="nav-links">
+      <li><span>Welcome</span></li>
+      <li><span>and</span></li>
+      <li><span>Enjoy</span></li>
+    </ul>
+  </nav>
+
+  <!-- ════ STICKY STAGE : Phases 1–3 ════ -->
+  <div id="scroll-container">
+    <div id="stage">
+
+      <!-- ── Phase 1: Hero Image (full-screen) ── -->
+      <div id="hero-image">
+        <div class="img-frame">
+          <div class="img-placeholder">
+            <img src="img/my-img.png" alt="Moafaq Ali" />
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Phase 2: Introduction Text ── -->
+      <div id="intro-text">
+        <div class="intro-tag">Portfolio — 2026</div>
+        <h1>Moafaq Ali —<br /><em>Art director</em><br />& senior visual<br />designer</h1>
+        <p>Associate Art Director & Digital Artist with over 11 years of experience in the advertising and design industry. I operate at the intersection of AI-Driven Art Direction, visual strategy, and innovative motion content for major campaigns.</p>
+      </div>
+
+      <!-- ── Phase 3a: Skills & Tools (left) ── -->
+      <div id="skills-text">
+        <div class="skills-header">
+          <h2>Skills &amp; Tools</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-block">
+            <strong>Visual Design</strong>
+            <p>specialize in translating strategic visions into high-impact visual executions that amplify brand authority. 
+              By bridging creative art direction with top-tier design, I build adaptable, scalable design systems tailored for comprehensive multi-platform campaigns and 
+              immersive digital environments.</p>
+          </div>
+          <div class="skill-block">
+            <strong>Brand Identity</strong>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat.</p>
+          </div>
+          <div class="skill-block">
+            <strong>Motion &amp; UI</strong>
+            <p>Defining the essence of brands. I design high-impact visual identities that bridge the gap between creative storytelling and business strategy, 
+              ensuring every brand stands out with authority.</p>
+          </div>
+          <div class="skill-block">
+            <strong>AI Skills</strong>
+            <p>AI-Enhanced Artistry. I leverage the power of generative intelligence to push creative boundaries—transforming complex, 
+              detailed prompts into stunning, bespoke visual worlds. From initial concept to full-scale digital campaigns.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Phase 3b: Softwares grid (right) ── -->
+      <div id="softwares-panel">
+        <div class="softwares-header">
+          <h2>softwares</h2>
+        </div>
+        <div class="softwares-grid">
+          <!-- EDIT: add / remove a logo tile here. The text inside <span class="sw-name">
+               is the name shown on hover — change it to whatever you like:
+               <div class="sw-tile"><img src="img/logos/NAME.svg" alt="Name"><span class="sw-name">App Name</span></div> -->
+          <div class="sw-tile"><img src="img/logos/ps.svg" alt="Photoshop"><span class="sw-name">Adobe Photoshop</span></div>
+          <div class="sw-tile"><img src="img/logos/ai.svg" alt="Illustrator"><span class="sw-name">Adobe Illustrator</span></div>
+          <div class="sw-tile"><img src="img/logos/pr.svg" alt="Premiere"><span class="sw-name">Adobe Premiere Pro</span></div>
+          <div class="sw-tile"><img src="img/logos/ae.svg" alt="After Effects"><span class="sw-name">Adobe After Effects</span></div>
+          <div class="sw-tile"><img src="img/logos/lr.svg" alt="Lightroom"><span class="sw-name">Adobe Lightroom</span></div>
+          <div class="sw-tile"><img src="img/logos/id.svg" alt="InDesign"><span class="sw-name">Adobe InDesign</span></div>
+          <div class="sw-tile"><img src="img/logos/fg.svg" alt="Figma"><span class="sw-name">Figma</span></div>
+          <div class="sw-tile"><img src="img/logos/office.svg" alt="Office"><span class="sw-name">Microsoft Office</span></div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div id="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+
+    </div><!-- /stage -->
+  </div><!-- /scroll-container -->
+
+
+  <!-- ══════════════════════════════════════════════════════════════
+       PROJECTS
+       Each project = a .project section (left text + right side-collage),
+       followed by a .gallery section (full masonry collage).
+       • To add a project: copy one full  Project NN  + its
+          Gallery NN  block and paste it, then change the number.
+       • In .project-collage you can add/delete <div class="ptile"> freely.
+       • In .gallery-grid you can add/delete <div class="g-item"> freely.
+       ══════════════════════════════════════════════════════════════ -->
+
+  <!-- Project 01 -->
+  <section class="project">
+    <span class="project-vlabel">Selected Works</span>
+    <div class="project-info">
+      <h2 class="project-name">EXPO<br>Osaka</h2>
+      <div class="project-block">
+        <h3>Role:</h3>
+        <p>Associate Art Director & Senior Graphic Designer</p>
+      </div>
+      <div class="project-block">
+        <h3>Art Direction:</h3>
+        <p>Shaped the creative identity for main platforms and aligned visual guidelines for stakeholders (Ministry of Culture, Heritage, Fashion, Music, and Asir Authorities).</p>
+      </div>
+      <div class="project-block">
+        <h3>Execution:</h3>
+        <p>Led visual asset production and dynamically adapted designs for live events, seminars, and sessions throughout the Expo.</p>
+      </div>
+      <div class="project-block">
+        <h3>The Impact:</h3>
+        <p>Positioned the pavilion as a top destination, attracting over 3 million visitors through an immersive experience inspired by historic Najdi architecture.</p>
+      </div>
+    </div>
+    <!-- SIDE COLLAGE — add/remove .ptile freely; optional size classes: wide / tall / big -->
+    <div class="project-collage">
+       <div class="ptile wide"><img src="img/Projects/Expo/Covers/expo-logo.svg" alt="expo-jresh"></div>
+      <div class="ptile wide"><img src="img/Projects/Expo/Covers/cov-pvln2.JPG" alt="expo-her"></div>
+      <div class="ptile wide"><img src="img/Projects/Expo/Covers/cov-shp.jpg" alt="expo-nature"></div>
+      <div class="ptile wide"><img src="img/Projects/Expo/Covers/cov-scrns.jpg" alt="expo-smrt"></div>
+      <div class="ptile wide"><img src="img/Projects/Expo/Covers/cov-jr.jpg" alt="expo-shmg"></div>
+       <div class="ptile wide"><img src="img/Projects/Expo/Covers/cov-pvln.JPG" alt="expo-jresh"></div>
+    </div>
+    <span class="project-num">01</span>
+  </section>
+
+  <!-- Gallery 01 — full collage for Project 01.
+       EDIT: add/remove <div class="g-item ..."> lines. Give each ONE shape class:
+       r-portrait (9:16) | r-tall (3:4) | r-wide (16:9). Put your <img> inside. -->
+  <section class="gallery">
+    <div class="gallery-grid">
+      <div class="g-item r-wide"><img src="img/Projects/Expo/scr.png" alt="expo-her"></div>
+      <div class="g-item r-tall"><img src="img/Projects/Expo/expo-her.gif" alt="expo-her"></div>
+      <div class="g-item r-portrait"><img src="img/Projects/Expo/expo-nature.gif" alt="expo-nature"></div>
+      <div class="g-item r-tall"><img src="img/Projects/Expo/expo-smrt.gif" alt="expo-smrt"></div>
+      <div class="g-item r-wide"><img src="img/Projects/Expo/direct3.png" alt="expo-shmg"></div>
+      <div class="g-item r-wide"><img src="img/Projects/Expo/expo-shmg.gif" alt="expo-shmg"></div>
+      <div class="g-item r-wide"><img src="img/Projects/Expo/direct2.png" alt="expo-shmg"></div>
+       <div class="g-item r-portrait"><img src="img/Projects/Expo/expo-jresh.gif" alt="expo-jresh"></div>
+      <div class="g-item r-tall"><img src="img/Projects/Expo/expo-vx.jpg" alt="Expo"></div>
+      <div class="g-item r-wide"><img src="img/Projects/Expo/direct1.png" alt="expo-shmg"></div>
+      <div class="g-item r-tall"><img src="img/Projects/Expo/expo-eid.jpg" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/Expo/expo-op.gif" alt=""></div>
+      <div class="g-item r-wide"><img src="img/Projects/Expo/expo-botanist.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- Project 02 -->
+  <section class="project">
+    <span class="project-vlabel">Selected Works</span>
+    <div class="project-info">
+      <h2 class="project-name">Fashion<br>Commission</h2>
+      <div class="project-block"><h3>Role:</h3><p>Executive Art Director & graphic team lead</p></div>
+      <div class="project-block"><h3>Art Direction:</h3><p>Luxury Visual Strategy: Spearheaded the creation of a comprehensive, high-end creative direction for the Commission’s
+        digital identity, establishing a premium visual language driven by sophisticated typography and high-fashion editorial layouts.</p></div>
+      <div class="project-block"><h3>Execution:</h3><p>Creative Leadership: Orchestrated the development of premium digital assets, leading cross-functional creative teams
+        to ensure absolute brand consistency, refined aesthetics, and elevated motion graphics across all digital touchpoints.</p></div>
+      <div class="project-block"><h3>Impact:</h3><p>Elevated Brand Identity: Successfully redefined the Commission’s digital footprint, solidifying a unified, premier global image.
+<br><br>Amplified Engagement: Significantly amplified audience connection and aesthetic appreciation, creating an impactful visual narrative that successfully showcases Saudi fashion to the world.</p></div>
+    </div>
+    <div class="project-collage">
+      <div class="ptile wide"><img src="img/Projects/FC/Covers/cov-3.JPG" alt="cov-3"></div>
+      <div class="ptile wide"><img src="img/Projects/FC/Covers/cov-logo.png" alt="cov-logo"></div>
+      <div class="ptile wide"><img src="img/Projects/FC/Covers/cov-4-wide.jpg" alt="cov-4-wide"></div>
+      <div class="ptile tall"><img src="img/Projects/FC/Covers/cov-5-tall.jpg" alt="cov-5-tall"></div>
+      <div class="ptile tall"><img src="img/Projects/FC/Covers/cov-1-tall.jpg" alt="cov-1-tall"></div>
+      <div class="ptile wide"><img src="img/Projects/FC/Covers/cov-2-wide.jpg" alt="cov-2-wide"></div>
+    </div>
+    <span class="project-num">02</span>
+  </section>
+
+  <!-- Gallery 02 -->
+  <section class="gallery">
+    <div class="gallery-grid">
+      <div class="g-item r-tall"><img src="img/Projects/FC/fc-bara'a.jpg" alt=""></div>
+      <div class="g-item r-wide"><img src="img/Projects/FC/fc-tkyo-w.jpg" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/FC/fc-ifm.jpg" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/FC/fc-fshn.jpg" alt=""></div>
+      <div class="g-item r-wide"><img src="img/Projects/FC/fc-x-w.jpg" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/FC/fc-vns1.jpg" alt=""></div>
+      <div class="g-item r-wide"><img src="img/Projects/FC/IG-MOC.png" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/FC/fc-vns2.jpg" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/FC/fc-1.gif" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/FC/fc-yth.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- Project 03 -->
+  <section class="project">
+    <span class="project-vlabel">Selected Works</span>
+    <div class="project-info">
+      <h2 class="project-name">Green<br>Riyadh</h2>
+      <div class="project-block"><h3>Role:</h3><p>Executive Art Director & graphic team lead</p></div>
+      <div class="project-block"><h3>Art Direction:</h3><p>Spearheaded the creation of a comprehensive, high-end visual strategy and creative direction for the Commission’s social media identity,
+         establishing a luxury design framework that seamlessly aligns with the Ministry of Culture’s global standards.</p></div>
+      <div class="project-block"><h3>Execution:</h3><p>Orchestrated the development of premium digital assets, high-fashion editorial layouts, and sophisticated motion graphics, 
+        leading creative teams to ensure absolute brand consistency and an elevated aesthetic across all digital channels.</p></div>
+      <div class="project-block"><h3>Impact:</h3><p>Successfully redefined the Commission’s digital footprint, establishing a unified premier brand image that significantly amplified audience engagement 
+        and created an impactful visual narrative showcasing Saudi fashion to the world.</p></div>
+    </div>
+    <div class="project-collage">
+      <div class="ptile wide"><img src="img/Projects/GR/Covers/cov-vid.gif" alt="cov-logo"></div>
+      <div class="ptile wide"><img src="img/Projects/GR/Covers/cov-wlk.JPG" alt="cov-4-wide"></div>
+      <div class="ptile wide"><img src="img/Projects/GR/Covers/cov-az.jpg" alt="cov-5-tall"></div>
+      <div class="ptile"><img src="img/Projects/GR/Covers/gr-logo.png" alt="cov-3"></div>
+      <div class="ptile tall"><img src="img/Projects/GR/Covers/cov-flwr.jpg" alt="cov-1-tall"></div>
+      <div class="ptile tall"><img src="img/Projects/GR/Covers/cov-kft.jpg" alt="cov-2-wide"></div>
+      <div class="ptile wide"><img src="img/Projects/GR/Covers/cov-str1.jpg" alt="cov-2-wide"></div>
+      <div class="ptile wide"><img src="img/Projects/GR/Covers/cov-str3.jpg" alt="cov-2-wide"></div>
+      <div class="ptile wide"><img src="img/Projects/GR/Covers/cov-str2.jpg" alt="cov-2-wide"></div>
+    </div>
+    <span class="project-num">03</span>
+  </section>
+
+  <!-- Gallery 03 -->
+  <section class="gallery">
+    <div class="gallery-grid">
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-az-port.jpg" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-eid-port.jpg" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-hnd-port.jpg" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/GR/gr-tall.gif" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-inf-port.jpg" alt=""></div>
+      <div class="g-item r-tall"><img src="img/Projects/GR/gr-vid-tall.gif" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-inf3-port.jpg" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-inf4-port.jpg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/GR/gr-vid-tall.gif" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-salm-port.jpg" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-sh-port.jpg" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-tr-portrait.jpg" alt=""></div>
+      <div class="g-item r-wide"><img src="img/Projects/GR/gr-vid-wide.gif" alt=""></div>
+      <div class="g-item r-portrait"><img src="img/Projects/GR/gr-tr2-port.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- Project 04 -->
+  <section class="project">
+    <span class="project-vlabel">Selected Works</span>
+    <div class="project-info">
+      <h2 class="project-name">World Cup<br>2034</h2><h3>Saudi arabia - Hosting Higher Authority</h3> <br>
+      <div class="project-block"><h3>Role:</h3><p>Senior graphic Designer</p></div>
+      <div class="project-block"><h3>Art Direction:</h3><p>Spearheaded the core visual identity frameworks for international sports presentations, transforming complex strategic concepts into premium, 
+unified visual directions approved by high-level organizing committees and global delegates.</p></div>
+      <div class="project-block"><h3>Execution:</h3><p>Crafted high-end editorial layouts, official bid books, and premium data-heavy infographics, 
+        while designing high-impact digital assets and large-scale spatial environment graphics for executive showcases.</p></div>
+      <div class="project-block"><h3>Impact:</h3><p>Delivered a flawless visual narrative that captured global attention, solidifying the Kingdom’s positioning as a premier destination for world-class sports events through a clean, modern design system.</p></div>
+    </div>
+    <div class="project-collage">
+      <div class="ptile wide"><img src="img/Projects/WC34/Covers/wc-logo.svg" alt=""></div>
+     <!-- <div class="ptile wide"><img src="img/Projects/WC34/Covers/cov-bk-3d.png" alt=""></div>-->
+      <div class="ptile tall"><img src="img/Projects/WC34/Covers/cov-book.png" alt=""></div>
+      <div class="ptile tall"><img src="img/Projects/WC34/Covers/cov-tshirt.png" alt=""></div>
+      <div class="ptile tall"><img src="img/Projects/WC34/Covers/cov-ppl.png" alt=""></div>
+      <div class="ptile wide"><img src="img/Projects/WC34/Covers/cov-jdah.jpg" alt=""></div>
+      <div class="ptile wide"><img src="img/Projects/WC34/Covers/cov-stdum.jpg" alt=""></div>
+    </div>
+    <span class="project-num">04</span>
+  </section>
+
+  <!-- Gallery 04 -->
+  <section class="gallery">
+    <div class="gallery-grid">
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-crsl01.jpg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-crsl02.jpg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-crsl03.jpg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-crsl1.jpg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-crsl2.jpg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-crsl3.jpg" alt=""></div>
+        <div class="g-item r-wide"><img src="img/Projects/WC34/wc-stdum.jpg" alt=""></div>
+        <div class="g-item r-wide"><img src="img/Projects/WC34/wc-wide.jpeg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-crsl4.jpg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-crsl5.jpg" alt=""></div>
+        <div class="g-item r-portrait"><img src="img/Projects/WC34/wc-inf1-port.jpg" alt=""></div>
+        <div class="g-item r-tall"><img src="img/Projects/WC34/wc-inf1-tall.jpg" alt=""></div>
+    </div>
+  </section>
+
+ 
+
+  <!-- ══════════════════════════════════════════════════════════════
+       BRANDING SHOWCASE  (PDF pages as a cinematic stacked carousel)
+       ──────────────────────────────────────────────────────────────
+       HOW TO EDIT THE PAGES:
+       • Each page is one <div class="brand-page"><img ...></div> inside
+         .brand-track. Add or remove pages freely — the carousel and its
+         scroll length resize themselves automatically (see js/main.js).
+       • Export your PDF pages to images (page1.jpg, page2.jpg, …) and
+         point the src at them. Recommended: same shape for every page.
+       • Change the title / description text in .brand-overlay below.
+       ══════════════════════════════════════════════════════════════ -->
+  <section class="branding" id="branding">
+    <div class="branding-scene">
+
+      <!-- Floating typography (transparent bg, top far-left, overlaps left page) -->
+      <div class="brand-overlay">
+        <h2 class="brand-title">OCTO <br>Branding</h2>
+        <h3 class="brand-desc">is a clean, contemporary wordmark designed to reflect the brand's modern and minimal identity. 
+          It embodies simplicity and confidence with a custom letterform that gives the brand a distinct presence.</h3>
+      </div>
+
+      <!-- Pages -->
+      <div class="brand-track">
+        <!-- EDIT: add / remove pages here -->
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p01.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p02.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p03.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p04.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p05.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p06.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p07.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p08.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p09.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p10.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p11.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p12.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p13.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p14.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p15.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p16.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p17.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p18.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p19.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p20.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p21.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p22.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p23.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p24.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p25.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p26.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p27.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p28.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p29.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p30.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p31.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p32.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p33.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p34.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p35.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/octo/p36.jpg" alt="Branding page 1"></div>
+      </div>
+
+      <!-- Navigation arrows (far-left = previous, far-right = next) -->
+      <button class="brand-arrow brand-prev" aria-label="Previous page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <button class="brand-arrow brand-next" aria-label="Next page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+
+      <!-- Page counter -->
+      <div class="brand-counter"><span class="bc-cur">01</span><span class="bc-sep">/</span><span class="bc-total">06</span></div>
+
+    </div><!-- /branding-scene -->
+  </section>
+  <section class="branding">
+    <div class="branding-scene">
+
+      <!-- Floating typography (transparent bg, top far-left, overlaps left page) -->
+      <div class="brand-overlay">
+        <h2 class="brand-title">Lunas<br>Branding</h2>
+        <h3 class="brand-desc">Enterprise event registration and management platform that scales to any
+event size. From registration to badge printing, manage everything seamlessly.</h3>
+      </div>
+
+      <!-- Pages -->
+      <div class="brand-track">
+        <!-- EDIT: add / remove pages here -->
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu01.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu02.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu03.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu04.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu05.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu06.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu07.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu08.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu09.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu10.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu11.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu12.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu13.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu14.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu15.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu16.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu17.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu18.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu19.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu20.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu21.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu22.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu23.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu24.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu25.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu26.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu27.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu28.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu29.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu30.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu31.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu32.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu33.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu34.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu35.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu36.jpg" alt="Branding page 1"></div>
+        <div class="brand-page"><img src="img/Projects/Branding/Lunas/lu37.jpg" alt="Branding page 1"></div>
+      </div>
+
+      <!-- Navigation arrows (far-left = previous, far-right = next) -->
+      <button class="brand-arrow brand-prev" aria-label="Previous page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <button class="brand-arrow brand-next" aria-label="Next page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+
+      <!-- Page counter -->
+      <div class="brand-counter"><span class="bc-cur">01</span><span class="bc-sep">/</span><span class="bc-total">06</span></div>
+
+    </div><!-- /branding-scene -->
+  </section>
+
+ 
+
+  <!-- ════ CLOSING SECTION ════
+       A calm sign-off before the footer: text on the left, photo on the right.
+       EDIT the heading/subtext and the image src below. -->
+  <section class="closing">
+    <div class="closing-text">
+      <span class="closing-tag">— The End</span>
+      <h2 class="closing-title">Thank you<br>for your time,</h2>
+      <p class="closing-sub">I hope you liked the journey.</p>
+    </div>
+    <div class="closing-photo">
+      <img src="img/my-logo.svg" alt="Moafaq Ali"> <!-- EDIT: closing photo -->
+    </div>
+  </section>
+
+  <!-- ════ FOOTER ════ -->
+  <footer class="site-footer">
+    <!-- Contact info — sits on the far LEFT -->
+    <div class="footer-info">
+      <!-- EDIT contact details below -->
+      <a class="foot-item" href="tel:00966542889784">
+        <svg viewBox="0 0 24 24" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        00966542889784
+      </a>
+      <a class="foot-item" href="mailto:moafaq.ali@gmail.com">
+        <svg viewBox="0 0 24 24" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        moafaq.ali@gmail.com
+      </a>
+      <span class="foot-item">
+        <svg viewBox="0 0 24 24" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Saudi Arabia, Riyadh
+      </span>
+    </div>
+
+    <!-- Credit — two icons beside each other + text -->
+    <div class="footer-credit">
+      <span class="credit-icons">
+        <!-- EDIT: swap these for social links/icons if you like -->
+        <svg viewBox="0 0 24 24" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+        <svg viewBox="0 0 24 24" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      </span>
+      This site designed and programed by: Moafaq Ali
+    </div>
+  </footer>
+
+  <!-- Floating button — appears after scrolling past the skills section.
+       (Scrolls back to top. Change its action/icon in js/main.js + this SVG.) -->
+  <button id="float-btn" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+  </button>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
